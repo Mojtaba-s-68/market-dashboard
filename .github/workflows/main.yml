@@ -1,0 +1,222 @@
+Get started with GitHub Actions
+Build, test, and deploy your code. Make code reviews, branch management, and issue triaging work the way you want. Select a workflow to get started.
+
+Skip this and set up a workflow yourself 
+
+Search workflows
+Suggested for this repository
+Python Package using Anaconda
+By GitHub Actions
+
+Python Package using Anaconda logo
+Create and test a Python package on multiple Python versions using Anaconda for package management.
+
+Python
+Publish Python Package
+By GitHub Actions
+
+Publish Python Package logo
+Publish a Python Package to PyPI on release.
+
+Python
+Django
+By GitHub Actions
+
+Django logo
+Build and Test a Django Project
+
+Python
+Pylint
+By GitHub Actions
+
+Pylint logo
+Lint a Python application with pylint.
+
+Python
+Python application
+By GitHub Actions
+
+Python application logo
+Create and test a Python application.
+
+Python
+Python package
+By GitHub Actions
+
+Python package logo
+Create and test a Python package on multiple Python versions.
+
+Python
+Deployment
+View alldeployment workflows
+Deploy Python app to Azure Functions App
+By Microsoft Azure
+
+Deploy Python app to Azure Functions App logo
+Build a Python app and deploy it to an Azure Functions App on Linux.
+
+Deployment
+Deploy a Python app to an Azure Web App
+By Microsoft Azure
+
+Deploy a Python app to an Azure Web App logo
+Build a Python app and deploy it to an Azure Web App.
+
+Deployment
+Deploy to Amazon ECS
+By Amazon Web Services
+
+Deploy to Amazon ECS logo
+Deploy a container to an Amazon ECS service powered by AWS Fargate or Amazon EC2.
+
+Deployment
+Build and Deploy to GKE
+By Google Cloud
+
+Build and Deploy to GKE logo
+Build a docker container, publish it to Google Container Registry, and deploy to GKE.
+
+Deployment
+Terraform
+By HashiCorp
+
+Terraform logo
+Set up Terraform CLI in your GitHub Actions workflow.
+
+Deployment
+Deploy to Alibaba Cloud ACK
+By Alibaba Cloud
+
+Deploy to Alibaba Cloud ACK logo
+Deploy a container to Alibaba Cloud Container Service for Kubernetes (ACK).
+
+Deployment
+Deploy to IBM Cloud Kubernetes Service
+By IBM
+
+Deploy to IBM Cloud Kubernetes Service logo
+Build a docker container, publish it to IBM Cloud Container Registry, and deploy to IBM Cloud Kubernetes Service.
+
+Deployment
+Tencent Kubernetes Engine
+By Tencent Cloud
+
+Tencent Kubernetes Engine logo
+This workflow will build a docker container, publish and deploy it to Tencent Kubernetes Engine (TKE).
+
+Deployment
+Security
+View allsecurity workflows
+CodeQL Analysis
+By GitHub
+
+Security analysis from GitHub for C, C++, C#, Go, Java, JavaScript, TypeScript, Python, Ruby, Kotlin and Swift developers.
+
+Code scanning
+Dependency Review
+By GitHub Actions
+
+Scans Pull Requests on each push for the introduction and/or resolution of vulnerable dependencies to the repository
+
+Dependency review
+APIsec Scan
+By APIsec
+
+APIsec Scan logo
+APIsec provides the industry’s only automated and continuous API testing platform that uncovers security vulnerabilities and logic flaws in APIs.
+
+Code scanning
+Bandit Scan
+By abirismyname
+
+Bandit Scan logo
+Bandit is free software designed to find common security issues in Python code, maintained by PyCQA
+
+Code scanning
+Continuous integration
+View allcontinuous integration workflows
+SLSA Generic generator
+By Open Source Security Foundation (OpenSSF)
+
+SLSA Generic generator logo
+Generate SLSA3 provenance for your existing release workflows
+
+Go
+Haskell
+By GitHub Actions
+
+Haskell logo
+Build and test a Haskell project with Cabal.
+
+Haskell
+Ruby Gem
+By GitHub Actions
+
+Ruby Gem logo
+Pushes a Ruby Gem to RubyGems and GitHub Package Registry.
+
+Ruby
+Scala
+By GitHub Actions
+
+Scala logo
+Build and test a Scala project with SBT.
+
+Scala
+Automation
+View allautomation workflows
+AI issue summary
+By GitHub Actions
+
+Summarizes new issues
+
+Automation
+Stale
+By GitHub Actions
+
+Checks for stale issues and pull requests
+
+Automation
+Labeler
+By GitHub Actions
+
+Labels pull requests based on the files changed
+
+Automation
+Greetings
+By GitHub Actions
+
+Greets users who are first time contributors to the repo
+
+Automation
+Pages
+View allPages workflows
+mdBook
+By GitHub Actions
+
+mdBook logo
+Package a site using mdBook.
+
+Static HTML
+By GitHub Actions
+
+Static HTML logo
+Deploy static files in a repository without a build.
+
+HTML
+Jekyll
+By GitHub Actions
+
+Jekyll logo
+Package a Jekyll site.
+
+Next.js
+By GitHub Actions
+
+Next.js logo
+Package a Next.js site.
+
+Browse all categories
+Deployment
+Security
+Continuous integration
