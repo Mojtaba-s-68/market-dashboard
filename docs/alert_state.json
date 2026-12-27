@@ -1,0 +1,36 @@
+{
+  "assets": {
+    "S&P 500": {
+      "price": 7430.93,
+      "direction": null
+    },
+    "Gold Futures": {
+      "price": 3651.5,
+      "direction": null
+    },
+    "EUR/USD": {
+      "price": 1.07,
+      "direction": null
+    },
+    "دلار آزاد": {
+      "price": 285770.0,
+      "direction": null
+    },
+    "طلای ۱۸ عیار": {
+      "price": 24824000.0,
+      "direction": null
+    },
+    "شاخص کل بورس": {
+      "price": 10983476.0,
+      "direction": null
+    },
+    "سکه امامی": {
+      "price": 248000000.0,
+      "direction": null
+    },
+    "تتر": {
+      "price": 290500.0,
+      "direction": null
+    }
+  }
+}
